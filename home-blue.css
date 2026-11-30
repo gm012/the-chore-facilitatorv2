@@ -1,0 +1,38 @@
+/* Homepage-only palette study. Brand blues sampled from chore-logo.png. */
+.home-blue-preview{--ink:#26343d;--charcoal:#26343d;--body:#52616b;--teal:#0072bc;--deep-teal:#005f9e;--cyan:#00aeef;--yellow:#f2ce45;--cream:#fff;--canvas:#fff;--mint:#edf8fd;--blue:#edf8fd;--line:#dce8ef;background:#fff}
+.home-blue-preview .site-header{background:#fffffff5}
+.home-blue-preview :is(h1,h2) em{font-family:inherit;font-style:normal;font-weight:600;color:var(--teal)}
+.home-blue-preview h1{font-weight:600;letter-spacing:-.045em}
+.home-blue-preview .home-hero{background:#fff}
+.home-blue-preview .hero-grid{grid-template-columns:.95fr 1.05fr;gap:44px}
+.home-blue-preview .hero-picture{border-radius:72px 18px 18px 18px}
+.home-blue-preview .hero-picture>img{height:auto;aspect-ratio:1.32;object-position:50% 45%}
+.home-blue-preview .photo-caption{background:white;border-left-color:var(--cyan);bottom:18px;left:-16px;padding:15px 20px}
+.home-blue-preview .button:hover{background:var(--deep-teal);box-shadow:0 5px 18px #0072bc14}
+.home-blue-preview .button.outline:hover{background:#edf8fd;color:var(--deep-teal)}
+.home-blue-preview .service-ribbon{background:#e4f6fe;color:#005b87;border-block:1px solid #c5eaf9}
+.home-blue-preview .service-ribbon a{font-weight:600;border-color:#bcdfee}
+.home-blue-preview .service-ribbon a:hover{background:#d1effc}
+.home-blue-preview .home-services{background:#f2f9fd}
+.home-blue-preview .service-card{box-shadow:0 5px 22px #0072bc06}
+.home-blue-preview .service-card .card-body{border-top:3px solid var(--cyan)}
+.home-blue-preview .card-photo img{height:auto;aspect-ratio:1.08;object-position:50% 45%}
+.home-blue-preview .tone-2 .card-photo img{object-position:70% 45%}
+.home-blue-preview .card-body{padding:24px 20px}
+.home-blue-preview .welcome-section{background:#fff}
+.home-blue-preview .steps-grid article{background:#f2f9fd;border:1px solid var(--line)}
+.home-blue-preview .candidate-band{background:#edf8fd}
+.home-blue-preview .candidate-note{background:#fff;border-top:3px solid var(--cyan)}
+.home-blue-preview .candidate-note h3{font-family:inherit;font-size:26px;font-weight:500;line-height:1.35}
+.home-blue-preview .closing{background:var(--teal);color:#fff}
+.home-blue-preview .closing .eyebrow{color:#fff}
+.home-blue-preview .closing .button.primary{background:#fff;color:var(--teal);border-color:#fff}
+.home-blue-preview .closing .button.outline{background:transparent;color:#fff;border-color:#fff}
+.home-blue-preview .closing .button:hover{background:#e4f6fe;color:#005f9e}
+.home-blue-preview .footer{background:#fff}
+.home-blue-preview .footer-strip{background:#f2f9fd}
+.home-blue-preview a:focus-visible,.home-blue-preview button:focus-visible{outline-color:#0072bc}
+.home-blue-preview .closing a:focus-visible{outline-color:#f2ce45}
+@media(max-width:900px){.home-blue-preview .hero-grid{gap:28px}.home-blue-preview .hero-picture>img{aspect-ratio:1.1}.home-blue-preview .photo-caption{font-size:12px;padding:12px 15px}.home-blue-preview .photo-caption strong{font-size:13px}}
+@media(max-width:700px){.home-blue-preview .hero-grid{grid-template-columns:1fr;gap:28px}.home-blue-preview .hero-picture>img{aspect-ratio:1.5}.home-blue-preview .hero-picture{margin-left:0;border-radius:48px 16px 16px 16px;margin-bottom:20px}.home-blue-preview .photo-caption{position:relative;left:auto;bottom:auto;margin:-18px 14px 0;width:fit-content}.home-blue-preview .hero-copy h1{font-size:clamp(36px,8vw,46px)}.home-blue-preview .card-body{padding:23px}.home-blue-preview .closing .button{min-width:0}}
+@media(max-width:600px){.home-blue-preview .service-grid{grid-template-columns:1fr}.home-blue-preview .card-photo img{aspect-ratio:1.5}.home-blue-preview .card-body h3{font-size:23px}.home-blue-preview .card-body p{font-size:15px}.home-blue-preview .card-body .text-link{font-size:14px}}
