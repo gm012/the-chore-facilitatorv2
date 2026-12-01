@@ -77,3 +77,18 @@
 @media(max-width:700px){.brand-blue .apply-practical-item,.brand-blue .client-requirement-row{grid-template-columns:1fr;gap:12px}}
 @media(max-width:380px){.brand-blue .nav-wrap{gap:12px}.brand-blue .brand{width:180px}.brand-blue .menu-toggle{flex-shrink:0;gap:8px}}
 .brand-blue .form-panel :is(.client-field-grid,.apply-field-grid,.contact-field-grid)+[class*='field-full']{margin-top:22px}
+
+/* Client feedback, 1 December: welcome first and three services. */
+.brand-blue .welcome-section h1{font-size:clamp(36px,4vw,56px)}
+.brand-blue .hero-copy h2{font-size:clamp(36px,4vw,56px);font-weight:600;letter-spacing:-.045em}
+.brand-blue .service-grid,.brand-blue .service-ribbon .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}
+.brand-blue .services-heading{text-align:left;justify-content:flex-start}
+.brand-blue .services-heading h2{max-width:850px}
+.brand-blue [data-arrangement][hidden]{display:none!important}
+.brand-blue .nav-wrap nav{gap:18px}.brand-blue .nav-wrap{gap:20px}
+@media(min-width:901px) and (max-width:1150px){.brand-blue .brand{width:190px}.brand-blue .nav-wrap nav{gap:12px;font-size:11px}.brand-blue .nav-wrap nav .button{font-size:12px;padding:12px 16px}}
+@media(max-width:900px){.brand-blue .nav-wrap nav{gap:4px}}
+@media(max-width:700px){.brand-blue .service-grid{grid-template-columns:1fr}.brand-blue .card-photo img{aspect-ratio:1.5}.brand-blue .service-ribbon a{padding:15px 8px}.brand-blue .welcome-section h1,.brand-blue .hero-copy h2{font-size:36px}}
+
+.brand-blue .welcome-copy h1+.lead{margin-top:20px}
+.brand-blue .section-head.centered>.eyebrow{max-width:none}

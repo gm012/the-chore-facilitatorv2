@@ -30,7 +30,6 @@
       "type": "checkbox",
       "allowed": [
         "nanny",
-        "domestic",
         "night-nurse",
         "housekeeper"
       ],
@@ -208,12 +207,6 @@
       "max": 255
     },
     {
-      "name": "school",
-      "required": false,
-      "type": "text",
-      "max": 255
-    },
-    {
       "name": "household_lifestyle",
       "required": false,
       "type": "textarea",
@@ -225,7 +218,6 @@
       "type": "select",
       "allowed": [
         "nanny",
-        "domestic",
         "night-nurse",
         "housekeeper",
         "not-sure"
@@ -239,33 +231,10 @@
       "max": 255
     },
     {
-      "name": "literacy_required",
-      "required": false,
-      "type": "radio",
-      "allowed": [
-        "yes",
-        "no",
-        "not-sure"
-      ],
-      "max": 255
-    },
-    {
       "name": "candidate_duties",
       "required": true,
       "type": "textarea",
       "max": 5000
-    },
-    {
-      "name": "weekday_hours",
-      "required": false,
-      "type": "text",
-      "max": 255
-    },
-    {
-      "name": "weekend_hours",
-      "required": false,
-      "type": "text",
-      "max": 255
     },
     {
       "name": "living_arrangement",
@@ -273,9 +242,7 @@
       "type": "select",
       "allowed": [
         "live-in",
-        "live-out",
-        "either",
-        "not-sure"
+        "live-out"
       ],
       "max": 255
     },
@@ -283,18 +250,6 @@
       "name": "preferred_start_date",
       "required": false,
       "type": "date",
-      "max": 255
-    },
-    {
-      "name": "salary_live_in",
-      "required": false,
-      "type": "text",
-      "max": 255
-    },
-    {
-      "name": "salary_live_out",
-      "required": false,
-      "type": "text",
       "max": 255
     },
     {
@@ -392,6 +347,41 @@
       "type": "checkbox",
       "allowed": [
         "on"
+      ],
+      "max": 255
+    },
+    {
+      "name": "working_arrangement",
+      "required": false,
+      "type": "select",
+      "allowed": [
+        "full-time",
+        "ad-hoc"
+      ],
+      "max": 255
+    },
+    {
+      "name": "days_per_week",
+      "required": false,
+      "type": "select",
+      "allowed": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "max": 255
+    },
+    {
+      "name": "weekends_required",
+      "required": false,
+      "type": "select",
+      "allowed": [
+        "yes",
+        "no"
       ],
       "max": 255
     }
