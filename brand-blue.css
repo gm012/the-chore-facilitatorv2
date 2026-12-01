@@ -92,3 +92,13 @@
 
 .brand-blue .welcome-copy h1+.lead{margin-top:20px}
 .brand-blue .section-head.centered>.eyebrow{max-width:none}
+
+/* The header is the single entry point for candidate applications. */
+.brand-blue .pathway-grid.single-action,.brand-blue .contact-options.single-action{grid-template-columns:1fr}
+.brand-blue .pathway-grid.single-action .pathway{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:40px;align-items:center}
+.brand-blue .pathway-grid.single-action .pathway>.eyebrow{grid-column:1/-1}
+.brand-blue .pathway-grid.single-action .pathway>p:not(.eyebrow){grid-column:1;margin-bottom:0;max-width:650px}
+.brand-blue .pathway-grid.single-action .pathway>.button{grid-column:2;grid-row:2/4}
+.brand-blue .closing .actions.single-action{display:flex}
+.brand-blue .hero-copy .actions.single-action .button{flex:initial}
+@media(max-width:700px){.brand-blue .pathway-grid.single-action .pathway{display:block}.brand-blue .pathway-grid.single-action .pathway>.button{margin-top:24px}}
