@@ -8,3 +8,5 @@ header?.addEventListener('focusin',()=>header.classList.remove('header-hidden'))
 // Show only the working-arrangement questions relevant to this enquiry.
 const arrangement=document.querySelector('[name="working_arrangement"]');
 if(arrangement){const update=()=>{document.querySelectorAll('[data-arrangement]').forEach(group=>{const active=group.dataset.arrangement===arrangement.value;group.hidden=!active;group.querySelectorAll('input,select').forEach(control=>{control.disabled=!active;});});};arrangement.addEventListener('change',update);arrangement.form.addEventListener('reset',()=>setTimeout(update,0));update();}
+
+window.addEventListener("resize",()=>{if(innerWidth>1050){nav?.classList.remove("open");toggle?.setAttribute("aria-expanded","false");toggle?.setAttribute("aria-label","Open navigation");}});

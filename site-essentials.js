@@ -19,6 +19,7 @@
   const submit=form.querySelector('button[aria-disabled]');
   const status=form.querySelector('.form-status');
   const kind=form.dataset.enquiryForm;
+  const contactHint=kind==='candidate'?'Please try again later.':'Please email admin@thechorefacilitator.co.za.';
   let ready=false;
   const endpoint=new URL('forms.php',location.href);
   const report=message=>{status.textContent=message;};
@@ -32,7 +33,7 @@
   }
   form.addEventListener('submit',async event=>{
    event.preventDefault();
-   if(!ready){report('Online submission is currently unavailable. Please email admin@thechorefacilitator.co.za.');return;}
+   if(!ready){report('Online submission is currently unavailable. '+contactHint);return;}
    if(!form.reportValidity())return;
    submit.disabled=true; form.setAttribute('aria-busy','true'); report('Sending…');
    const controller=new AbortController();
@@ -42,12 +43,12 @@
     const result=await response.json();
     if(!response.ok||!result.ok){
      if(response.status===403){await refreshToken();throw new Error('Your session expired. Your details are still here; please submit again.');}
-     throw new Error(result.message||'We could not send your message. Your details are still here; please try again or email admin@thechorefacilitator.co.za.');
+     throw new Error(result.message||('We could not send your message. Your details are still here. '+contactHint));
     }
-    form.reset(); report('Your information has been received. Thank you. If you do not hear back, please email admin@thechorefacilitator.co.za.');
+    form.reset(); report('Your information has been received. Thank you.');
     ready=false;
     try{await refreshToken();}catch{report('Your information has been received. Please refresh the page before sending another message.');}
-   }catch(error){report(error.name==='AbortError'?'The request timed out and delivery could not be confirmed. Your details are still here. Please contact admin@thechorefacilitator.co.za before sending again.':error.message||'Sending failed. Your details are still here.');}
+   }catch(error){report(error.name==='AbortError'?'The request timed out and delivery could not be confirmed. Your details are still here. Please check with us before sending again.':error.message||'Sending failed. Your details are still here.');}
    finally{clearTimeout(timer);submit.disabled=!ready;form.removeAttribute('aria-busy');status.focus({preventScroll:true});}
   });
   if(location.hostname.endsWith('.github.io')||document.documentElement.dataset.siteMode==='preview'){
@@ -56,6 +57,6 @@
    return;
   }
   try{await refreshToken(); const note=form.querySelector('[class$="submit"] p, .client-submit-area p'); if(note)note.textContent='Your information will be used to respond to your enquiry.';}
-  catch{report('Online submission is currently unavailable. Please email admin@thechorefacilitator.co.za.');}
+  catch{report('Online submission is currently unavailable. '+contactHint);}
  });
 })();

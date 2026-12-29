@@ -1,0 +1,12 @@
+/* Keep the approved blue direction while accommodating the expanded questionnaire. */
+.reference-entry{min-width:0;border:1px solid var(--line,#dce8ee);border-radius:16px;padding:24px;margin:24px 0}
+.reference-entry legend,.document-block legend,.reference-block>legend{font-size:1.1rem;font-weight:600;padding:0 8px;color:#253b46}
+.reference-remove{margin-top:18px;background:transparent;border:0;cursor:pointer;min-height:44px}
+.field-help{display:block;font-size:.88rem;line-height:1.65;margin-top:8px;color:#526976}
+.apply-practical-item[hidden]{display:none!important}
+.apply-field input[type=file]{width:100%;max-width:100%;padding:12px;font-size:.9rem}
+.apply-field input::file-selector-button{background:#edf8fd;color:#006db3;border:1px solid #b4d8eb;border-radius:5px;padding:10px;margin-right:10px;cursor:pointer}
+.closing a:not(.button){color:inherit;text-decoration:underline;overflow-wrap:anywhere}
+.narrow .lead a{overflow-wrap:anywhere}
+.apply-block{min-width:0}
+@media(max-width:600px){.reference-entry{padding:16px 12px}.closing .button{white-space:normal;text-align:center}.document-block input[type=file]{font-size:.8rem;padding:8px}.apply-field-grid{min-width:0}}
